@@ -74,7 +74,7 @@ body {
 
 .hero-text h1 {
     font-size: 40px;
-    font-family: 'Cinzel Decorative', sans-serif;
+    font-family: 'Poppins', sans-serif;
     color: #A4CBE1;
     /* width: 600px; */
 }
@@ -180,7 +180,7 @@ body {
 .text-box p {
     color: #03045e;
     padding-top: 20px;
-    font-family: 'Oswald', sans-serif;
+    font-family: 'Roboto', sans-serif;
     line-height: 1.6;
     font-size: 15px;
 }
@@ -195,7 +195,7 @@ body {
         0 12px 20px rgba(31, 78, 121, 0.6);
     margin-top: 30px;
     cursor: pointer;
-    font-family: 'Cinzel Decorative', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-weight: 900;
     background-color: #03045e;
     color: white;

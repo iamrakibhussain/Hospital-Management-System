@@ -2,32 +2,31 @@ const heroImg = document.getElementById("hero-img")
 const heroHeading = document.getElementById("hero-heading")
 const heroPara = document.getElementById("hero-des")
 
-fetch("header.html")
-    .then(res => res.text())
-    .then(data => {
-        document.body.insertAdjacentHTML("afterbegin", data);
+// Highlight active menu item
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
+const menuItems = document.querySelectorAll(".menu-item");
 
-        const currentPage = window.location.pathname.split("/").pop();
-        const menuItems = document.querySelectorAll(".menu-item");
+menuItems.forEach(item => {
+    const href = item.getAttribute("href");
+    if (href === currentPage || (currentPage === "" && href === "index.html")) {
+        item.classList.add("active");
+    }
+});
 
-        menuItems.forEach(item => {
-            if (item.getAttribute("href") === currentPage) {
-                item.classList.add("active");
-            }
-        });
+// Mobile menu functionality
+const menuBar = document.getElementById("menubar");
+const menuClose = document.getElementById("menu-close");
+const mobileMenu = document.getElementById("mobile-menu");
 
-        const menuBar = document.getElementById("menubar");
-        const menuClose = document.getElementById("menu-close");
-        const mobileMenu = document.getElementById("mobile-menu");
-
-        menuBar.addEventListener('click', () => {
-            mobileMenu.style.left = '0';
-        });
-
-        menuClose.addEventListener('click', () => {
-            mobileMenu.style.left = '-50%';
-        });
+if (menuBar && menuClose && mobileMenu) {
+    menuBar.addEventListener('click', () => {
+        mobileMenu.style.left = '0';
     });
+
+    menuClose.addEventListener('click', () => {
+        mobileMenu.style.left = '-50%';
+    });
+}
 
 
 const heroData = [
@@ -161,12 +160,14 @@ Array.from(doctorCards).forEach((card, index) => {
 const appointsubBtn = document.getElementById("appoint-sub-btn");
 const submitConfirmmessage = document.getElementById("formMessage");
 
-appointsubBtn.addEventListener('click', (event) => {
-    event.preventDefault()
-    submitConfirmmessage.textContent = `✅ Your appointment request has been successfully submitted!
+if (appointsubBtn) {
+    appointsubBtn.addEventListener('click', (event) => {
+        event.preventDefault();
+        submitConfirmmessage.textContent = `✅ Your appointment request has been successfully submitted!
 Our team will contact you shortly.`;
-
-});
+        submitConfirmmessage.classList.add('show');
+    });
+}
 
 const copyrightEl = document.getElementById("copyright");
 
