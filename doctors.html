@@ -1,12 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Our Doctors | Life-Track Hospital</title>
+    <link rel="stylesheet" href="CssFiles/index.css">
+    <link rel="stylesheet" href="CssFiles/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstapi.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { padding-top: 68px; }
+        
+        .doctors-container {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 40px;
+        }
+
+        .doctors-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .doctors-header h1 {
+            color: #0077B6;
+            font-size: 36px;
+            margin-bottom: 10px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .doctors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .doctor-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .doctor-image {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 80px;
+            position: relative;
+        }
+
+        .social-profile {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 119, 182, 0.9);
+            padding: 20px 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            border-radius: 5px 0 0 5px;
+            transition: left 0.3s;
+            left: -200px;
+        }
+
+        .social-profile a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+
+        .social-profile a:hover {
+            color: #02C39A;
+        }
+
+        .doctor-info {
+            padding: 20px;
+        }
+
+        .doctor-info h3 {
+            color: #0077B6;
+            margin-bottom: 5px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .doctor-specialty {
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .doctor-description {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .doctor-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .experience {
+            font-size: 14px;
+            color: #0077B6;
+            font-weight: 600;
+        }
+    </style>
 </head>
+
 <body>
-    
-    <script src="JsFiles/index.js"></script>
+    <header>
+        <div class="header-el">
+            <div class="logo">
+                <a href="index.html"><img src="Images/Life Track Logo.png"
+                        alt="Life-Track Your Digital Health Partner"></a>
+            </div>
+            <div class="menu-el">
+                <nav>
+                    <a class="menu-item" href="index.html">Home</a>
+                    <a class="menu-item" href="service.html">Services</a>
+                    <a class="menu-item" href="department.html">Departments</a>
+                    <a class="menu-item" href="doctors.html">Doctors</a>
+                    <a class="menu-item" href="about.html">About Us</a>
+                    <a class="menu-item" href="contact.html">Contact</a>
+                    <a class="menu-item" href="login.html"><i class="fa-solid fa-user" style="color: black; font-size: 20px;"></i></a>
+                </nav>
+            </div>
+            <button id="appoint-btn" class="btn"><a href="appointment.html">Appointments</a></button>
+            <i id="menubar" class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="mobile-header" id="mobile-menu">
+        <i id="menu-close" class="fa-solid fa-xmark"></i>
+        <div class="mobile-nav">
+            <a class="mobile-menu" href="index.html">Home</a>
+            <a class="mobile-menu" href="about.html">About Us</a>
+            <a class="mobile-menu" href="service.html">Services</a>
+            <a class="mobile-menu" href="department.html">Departments</a>
+            <a class="mobile-menu" href="doctors.html">Doctors</a>
+            <a class="mobile-menu" href="contact.html">Contact</a>
+            <a class="mobile-menu" href="login.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+    </div>
+
+    <div class="doctors-container">
+        <div class="doctors-header">
+            <h1>👨‍⚕️ Our Doctors</h1>
+            <p>Meet our team of experienced and dedicated medical professionals</p>
+        </div>
+
+        <div class="doctors-grid">
+            <div class="doctor-card">
+                <div class="doctor-image">👨‍⚕️
+                    <div class="social-profile">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Rajesh Kumar</h3>
+                    <p class="doctor-specialty">Cardiologist</p>
+                    <p class="doctor-description">Expert in cardiac care with over 15 years of experience in treating heart diseases.</p>
+                    <div class="doctor-footer">
+                        <span class="experience">15+ Years</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-image">👩‍⚕️
+                    <div class="social-profile">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Priya Sharma</h3>
+                    <p class="doctor-specialty">Neurologist</p>
+                    <p class="doctor-description">Specialized in neurological disorders with expertise in brain and nervous system.</p>
+                    <div class="doctor-footer">
+                        <span class="experience">12+ Years</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-image">👨‍⚕️
+                    <div class="social-profile">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Amit Singh</h3>
+                    <p class="doctor-specialty">Orthopedic Surgeon</p>
+                    <p class="doctor-description">Specializes in joint repair and orthopedic surgery with minimally invasive techniques.</p>
+                    <div class="doctor-footer">
+                        <span class="experience">18+ Years</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-image">👩‍⚕️
+                    <div class="social-profile">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Neha Verma</h3>
+                    <p class="doctor-specialty">Pediatrician</p>
+                    <p class="doctor-description">Dedicated to child healthcare with expertise in pediatric medicine and family care.</p>
+                    <div class="doctor-footer">
+                        <span class="experience">10+ Years</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-image">👨‍⚕️
+                    <div class="social-profile">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Sanjay Gupta</h3>
+                    <p class="doctor-specialty">General Physician</p>
+                    <p class="doctor-description">Primary care specialist providing comprehensive health assessments and preventive care.</p>
+                    <div class="doctor-footer">
+                        <span class="experience">14+ Years</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-image">👩‍⚕️
+                    <div class="social-profile">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="doctor-info">
+                    <h3>Dr. Deepika Patel</h3>
+                    <p class="doctor-specialty">Oncologist</p>
+                    <p class="doctor-description">Expert in cancer treatment with compassionate approach and personalized plans.</p>
+                    <div class="doctor-footer">
+                        <span class="experience">16+ Years</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="JsFiles/index.js" defer></script>
 </body>
+
 </html>

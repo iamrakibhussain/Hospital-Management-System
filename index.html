@@ -4,20 +4,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#0077B6">
     <title>Life-Track | Hospital Management System</title>
     <link rel="stylesheet" href="CssFiles/index.css">
+    <link rel="stylesheet" href="CssFiles/header.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel+Decorative:wght@400;700;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald&family=Poppins:wght@300;400;500;600&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 </head>
 
 <body>
+    <header>
+        <div class="header-el">
+            <div class="logo">
+                <a href="index.html"><img src="Images/Life Track Logo.png"
+                        alt="Life-Track Your Digital Health Partner"></a>
+            </div>
+            <div class="menu-el">
+                <nav>
+                    <a class="menu-item" href="index.html">Home</a>
+
+                    <a class="menu-item" href="service.html">Services</a>
+                    <a class="menu-item" href="department.html">Departments</a>
+                    <a class="menu-item" href="doctors.html">Doctors</a>
+                    <a class="menu-item" href="about.html">About Us</a>
+                    <a class="menu-item" href="contact.html">Contact</a>
+                    <a class="menu-item" href="login.html"><i class="fa-solid fa-user" style="color: black; font-size: 20px;"></i></a>
+                </nav>
+            </div>
+            <button id="appoint-btn" class="btn"><a href="appointment.html">Appointments</a></button>
+            <i id="menubar" class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+    <div class="mobile-header" id="mobile-menu">
+        <i id="menu-close" class="fa-solid fa-xmark"></i>
+        <div class="mobile-nav">
+            <a class="mobile-menu" href="index.html">Home</a>
+            <a class="mobile-menu" href="about.html">About Us</a>
+            <a class="mobile-menu" href="service.html">Services</a>
+            <a class="mobile-menu" href="department.html">Departments</a>
+            <a class="mobile-menu" href="doctors.html">Doctors</a>
+            <a class="mobile-menu" href="contact.html">Contact</a>
+            <a class="mobile-menu" href="login.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+    </div>
     <div id="hero">
-        <img id="hero-img" src="Images/Hero/hero image 1.jpg" alt="Hero Image">
+        <img id="hero-img" src="Images/Hero/hero image 1.jpg" alt="Hero Image" loading="lazy">
         <div class="hero-text">
             <h1 id="hero-heading"></h1>
             <p id="hero-des"></p>
@@ -36,7 +71,7 @@
             </p>
             <a href="about.html"><button class="btn">Learn More</button></a>
         </div>
-        <img src="Images/about image.png" alt="Life-Track Hospital">
+        <img src="Images/about image.png" alt="Life-Track Hospital" loading="lazy">
     </div>
 
     <div class="achievement" id="achieve">
@@ -79,7 +114,7 @@
             expertise, modern technology, and compassionate care for every patient.</p>
         <div class="swiper-wrapper">
             <div class="swiper-slide">
-                <img src="Images/Depertment/Cardiology.jpg" alt="">
+                <img src="Images/Depertment/Cardiology.jpg" alt="Cardiology Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-heart-pulse" style="color: red;"></i></div>
@@ -96,7 +131,7 @@
 
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Neurology.jpg" alt="">
+                <img src="Images/Depertment/Neurology.jpg" alt="Neurology Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-brain" style="color: #6c5ce7;"></i></div>
@@ -112,7 +147,7 @@
 
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Orthopedics.jpg" alt="">
+                <img src="Images/Depertment/Orthopedics.jpg" alt="Orthopedics Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-bone" style="color: #b2bec3;"></i></div>
@@ -127,7 +162,7 @@
                 </div>
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Pediatrics.jpg" alt="">
+                <img src="Images/Depertment/Pediatrics.jpg" alt="Pediatrics Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-baby" style="color: #ff7675;"></i></div>
@@ -141,7 +176,7 @@
                 </div>
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Dental Care.jpg" alt="">
+                <img src="Images/Depertment/Dental Care.jpg" alt="Dental Care Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-tooth" style="color: #636e72;"></i></div>
@@ -156,7 +191,7 @@
                 </div>
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Emergency Unit.jpg" alt="">
+                <img src="Images/Depertment/Emergency Unit.jpg" alt="Emergency Unit Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-truck-medical" style="color: #d63031;"></i></div>
@@ -170,7 +205,7 @@
                 </div>
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Dermatology.jpg" alt="">
+                <img src="Images/Depertment/Dermatology.jpg" alt="Dermatology Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-user" style="color: #2d3436;"></i></div>
@@ -184,7 +219,7 @@
                 </div>
             </div>
             <div class="swiper-slide">
-                <img src="Images/Depertment/Radiology.jpg" alt="">
+                <img src="Images/Depertment/Radiology.jpg" alt="Radiology Department">
                 <div class="text-box">
                     <div class="title">
                         <div class="icon-box"><i class="fa-solid fa-x-ray" style="color: #2d3436;"></i></div>
@@ -425,9 +460,7 @@
 
         <div class="card-box">
             <div class="testimonial-card">
-                <div class="patient-img">
-                    <img src="https://images.pexels.com/photos/6812458/pexels-photo-6812458.jpeg" alt="">
-                </div>
+                <div class="patient-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; width: 100px; height: 100px; border-radius: 50%; font-size: 50px;">👨</div>
                 <div class="patient-info">
                     <h3 class="patient-name">Aminul Islam</h3>
                     <p class="patient-role">Recovered from Heart Surgery</p>
@@ -467,9 +500,7 @@
                 </p>
             </div>
             <div class="testimonial-card">
-                <div class="patient-img">
-                    <img src="https://images.pexels.com/photos/6011655/pexels-photo-6011655.jpeg" alt="">
-                </div>
+                <div class="patient-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; width: 100px; height: 100px; border-radius: 50%; font-size: 50px;">👩</div>
                 <div class="patient-info">
                     <h3 class="patient-name">Mahmudul Hasan</h3>
                     <p class="patient-role">Recovered from Orthopedic Surgery</p>
@@ -488,9 +519,7 @@
                 </p>
             </div>
             <div class="testimonial-card">
-                <div class="patient-img">
-                    <img src="https://images.pexels.com/photos/33932447/pexels-photo-33932447.jpeg" alt="">
-                </div>
+                <div class="patient-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; width: 100px; height: 100px; border-radius: 50%; font-size: 50px;">👨‍💼</div>
                 <div class="patient-info">
                     <h3 class="patient-name">Rina Akter</h3>
                     <p class="patient-role">Regular Health Check-up Patient</p>
@@ -509,9 +538,7 @@
                 </p>
             </div>
             <div class="testimonial-card">
-                <div class="patient-img">
-                    <img src="https://images.pexels.com/photos/8875491/pexels-photo-8875491.jpeg" alt="">
-                </div>
+                <div class="patient-img" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); display: flex; align-items: center; justify-content: center; width: 100px; height: 100px; border-radius: 50%; font-size: 50px;">👩‍💼</div>
                 <div class="patient-info">
                     <h3 class="patient-name">Tariq Rahman</h3>
                     <p class="patient-role">Recovered from COVID-19 Treatment</p>
@@ -529,9 +556,7 @@
                 </p>
             </div>
             <div class="testimonial-card">
-                <div class="patient-img">
-                    <img src="https://images.pexels.com/photos/11928561/pexels-photo-11928561.jpeg" alt="">
-                </div>
+                <div class="patient-img" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); display: flex; align-items: center; justify-content: center; width: 100px; height: 100px; border-radius: 50%; font-size: 50px;">👴</div>
                 <div class="patient-info">
                     <h3 class="patient-name">Farhana Ahmed</h3>
                     <p class="patient-role">Recovered from Kidney Treatment</p>
@@ -580,7 +605,7 @@
                 </div>
 
                 <div class="blog-card">
-                    <img src="https://images.pexels.com/photos/128597/pexels-photo-128597.jpeg" alt="Heart Health">
+                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #ff6b6b 0%, #ff8b94 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Heart Health">❤️</div>
                     <div class="blog-content">
                         <span class="blog-category">Heart Health</span>
                         <h3 class="blog-title">How to Prevent Heart Disease</h3>
@@ -608,8 +633,7 @@
                 </div>
 
                 <div class="blog-card">
-                    <img src="https://images.pexels.com/photos/5996759/pexels-photo-5996759.jpeg"
-                        alt="Regular Checkups">
+                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Preventive Care">💋</div>
                     <div class="blog-content">
                         <span class="blog-category">Preventive Care</span>
                         <h3 class="blog-title">Why Regular Checkups Can Save Your Life</h3>
@@ -638,8 +662,7 @@
                 </div>
 
                 <div class="blog-card">
-                    <img src="https://images.pexels.com/photos/17219694/pexels-photo-17219694.jpeg"
-                        alt="Healthy Sleep Tips">
+                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Sleep Tips">😴</div>
                     <div class="blog-content">
                         <h3>🛌 The Importance of Quality Sleep</h3>
                         <p>Lack of proper sleep can lead to serious health problems. Learn how to build better sleep
@@ -745,7 +768,7 @@
     </footer>
 
 
-    <script src="JsFiles/index.js"></script>
+    <script src="JsFiles/index.js" defer></script>
 </body>
 
 </html>

@@ -4,19 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#0077B6">
     <title>Life-Track Service Page Content</title>
     <link rel="stylesheet" href="CssFiles/service.css">
     <link rel="stylesheet" href="CssFiles/servicepageresponsive.css">
-
+    <link rel="stylesheet" href="CssFiles/header.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel+Decorative:wght@400;700;900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald&family=Poppins:wght@300;400;500;600&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            padding-top: 68px;
+        }
+    </style>
 </head>
 
 <body>
+    <header>
+        <div class="header-el">
+            <div class="logo">
+                <a href="index.html"><img src="Images/Life Track Logo.png"
+                        alt="Life-Track Your Digital Health Partner"></a>
+            </div>
+            <div class="menu-el">
+                <nav>
+                    <a class="menu-item" href="index.html">Home</a>
+                    <a class="menu-item" href="service.html">Services</a>
+                    <a class="menu-item" href="department.html">Departments</a>
+                    <a class="menu-item" href="doctors.html">Doctors</a>
+                    <a class="menu-item" href="about.html">About Us</a>
+                    <a class="menu-item" href="contact.html">Contact</a>
+                    <a class="menu-item" href="login.html"><i class="fa-solid fa-user" style="color: black; font-size: 20px;"></i></a>
+                </nav>
+            </div>
+            <button id="appoint-btn" class="btn"><a href="appointment.html">Appointments</a></button>
+            <i id="menubar" class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+    <div class="mobile-header" id="mobile-menu">
+        <i id="menu-close" class="fa-solid fa-xmark"></i>
+        <div class="mobile-nav">
+            <a class="mobile-menu" href="index.html">Home</a>
+            <a class="mobile-menu" href="about.html">About Us</a>
+            <a class="mobile-menu" href="service.html">Services</a>
+            <a class="mobile-menu" href="department.html">Departments</a>
+            <a class="mobile-menu" href="doctors.html">Doctors</a>
+            <a class="mobile-menu" href="contact.html">Contact</a>
+            <a class="mobile-menu" href="login.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+    </div>
 
     <div id="container">
         <section class="hero-section">
@@ -29,8 +67,7 @@
         <div class="service-box">
 
             <div class="service-card">
-                <img src="https://images.pexels.com/photos/7578800/pexels-photo-7578800.jpeg"
-                    alt="General Consultation service">
+                <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="General Consultation">👨‍⚕️</div>
                 <div class="service-title">
                     <h2>General Consultation</h2>
                     <i class="fa-solid fa-user-doctor" style="color: white; font-size: 30px;"></i>
@@ -50,8 +87,7 @@
             </div>
 
             <div class="service-card">
-                <img src="https://images.pexels.com/photos/236380/pexels-photo-236380.jpeg"
-                    alt="Emergency Care Service">
+                <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Emergency Care">🚑</div>
                 <div class="service-title">
                     <h2>Emergency Care</h2>
                     <i class="fa-solid fa-ambulance" style="color: rgb(197, 4, 4); font-size: 30px;"></i>
@@ -72,8 +108,7 @@
             </div>
 
             <div class="service-card">
-                <img src="https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg"
-                    alt="Laboratory & Diagnostics service">
+                <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Laboratory & Diagnostics">🧪</div>
                 <div class="service-title">
                     <h2>Laboratory & Diagnostics</h2>
                     <i class="fa-solid fa-vials" style="color: blue; font-size: 30px;"></i>
@@ -94,7 +129,7 @@
             </div>
 
             <div class="service-card">
-                <img src="https://images.pexels.com/photos/4226257/pexels-photo-4226257.jpeg" alt="Radiology service">
+                <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Radiology & Imaging">🖥️</div>
                 <div class="service-title">
                     <h2>Radiology & Imaging</h2>
                     <i class="fa-solid fa-x-ray" style="color: white; font-size: 30px;"></i>
@@ -115,8 +150,7 @@
             </div>
 
             <div class="service-card">
-                <img src="https://images.pexels.com/photos/10949052/pexels-photo-10949052.jpeg"
-                    alt="Surgery & Operation Theatre service">
+                <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Surgery">🚠</div>
                 <div class="service-title">
                     <h2>Surgery & Operation Theatre</h2>
                     <i class="fa-solid fa-procedures" style="color: bisque; font-size: 30px;"></i>
@@ -137,8 +171,7 @@
             </div>
 
             <div class="service-card">
-                <img src="https://images.pexels.com/photos/3376787/pexels-photo-3376787.jpeg"
-                    alt="Pediatrics Care service">
+                <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); display: flex; align-items: center; justify-content: center; font-size: 80px;" role="img" aria-label="Pediatrics">🙻</div>
                 <div class="service-title">
                     <h2>Pediatrics Care</h2>
                     <i class="fa-solid fa-baby" style="color: firebrick; font-size: 30px;"></i>
@@ -161,7 +194,7 @@
         </div>
     </div>
 
-    <script src="JsFiles/index.js"></script>
+    <script src="JsFiles/index.js" defer></script>
 </body>
 
 </html>

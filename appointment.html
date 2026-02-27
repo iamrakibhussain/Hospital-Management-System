@@ -1,12 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Book Appointment | Life-Track Hospital</title>
+    <link rel="stylesheet" href="CssFiles/index.css">
+    <link rel="stylesheet" href="CssFiles/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .appoint-container {
+            max-width: 600px;
+            margin: 80px auto;
+            padding: 40px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .appoint-container h1 {
+            color: #0077B6;
+            text-align: center;
+            margin-bottom: 30px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #333;
+            font-weight: 500;
+            margin-bottom: 8px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #0077B6;
+            box-shadow: 0 0 5px rgba(0, 119, 182, 0.3);
+        }
+
+        .btn-appointment {
+            width: 100%;
+            padding: 12px;
+            background-color: #0077B6;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            transition: background-color 0.3s;
+        }
+
+        .btn-appointment:hover {
+            background-color: #005a91;
+        }
+
+        #formMessage {
+            margin-top: 20px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+            font-weight: 500;
+        }
+
+        #formMessage.show {
+            display: block;
+        }
+    </style>
 </head>
+
 <body>
-    
-    <script src="JsFiles/index.js"></script>
+    <header>
+        <div class="header-el">
+            <div class="logo">
+                <a href="index.html"><img src="Images/Life Track Logo.png"
+                        alt="Life-Track Your Digital Health Partner"></a>
+            </div>
+            <div class="menu-el">
+                <nav>
+                    <a class="menu-item" href="index.html">Home</a>
+                    <a class="menu-item" href="service.html">Services</a>
+                    <a class="menu-item" href="department.html">Departments</a>
+                    <a class="menu-item" href="doctors.html">Doctors</a>
+                    <a class="menu-item" href="about.html">About Us</a>
+                    <a class="menu-item" href="contact.html">Contact</a>
+                    <a class="menu-item" href="login.html"><i class="fa-solid fa-user" style="color: black; font-size: 20px;"></i></a>
+                </nav>
+            </div>
+            <button id="appoint-btn" class="btn"><a href="appointment.html">Appointments</a></button>
+            <i id="menubar" class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+    <div class="mobile-header" id="mobile-menu">
+        <i id="menu-close" class="fa-solid fa-xmark"></i>
+        <div class="mobile-nav">
+            <a class="mobile-menu" href="index.html">Home</a>
+            <a class="mobile-menu" href="about.html">About Us</a>
+            <a class="mobile-menu" href="service.html">Services</a>
+            <a class="mobile-menu" href="department.html">Departments</a>
+            <a class="mobile-menu" href="doctors.html">Doctors</a>
+            <a class="mobile-menu" href="contact.html">Contact</a>
+            <a class="mobile-menu" href="login.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+    </div>
+
+    <div class="appoint-container">
+        <h1>📅 Book Your Appointment</h1>
+        <form id="appointmentForm">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="department">Select Department *</label>
+                <select id="department" name="department" required>
+                    <option value="">-- Choose Department --</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Neurology">Neurology</option>
+                    <option value="Orthopedics">Orthopedics</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                    <option value="General Consultation">General Consultation</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Preferred Date *</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Additional Notes</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us more about your appointment..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-appointment" id="appoint-sub-btn">Book Appointment</button>
+        </form>
+        <div id="formMessage"></div>
+    </div>
+
+    <script src="JsFiles/index.js" defer></script>
 </body>
+
 </html>
