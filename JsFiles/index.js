@@ -1,12 +1,12 @@
-const heroImg = document.getElementById("hero-img")
-const heroHeading = document.getElementById("hero-heading")
-const heroPara = document.getElementById("hero-des")
+const heroImg = document.getElementById("hero-img");
+const heroHeading = document.getElementById("hero-heading");
+const heroPara = document.getElementById("hero-des");
 
 // Highlight active menu item
 const currentPage = window.location.pathname.split("/").pop() || "index.html";
 const menuItems = document.querySelectorAll(".menu-item");
 
-menuItems.forEach(item => {
+menuItems.forEach((item) => {
     const href = item.getAttribute("href");
     if (href === currentPage || (currentPage === "" && href === "index.html")) {
         item.classList.add("active");
@@ -19,15 +19,14 @@ const menuClose = document.getElementById("menu-close");
 const mobileMenu = document.getElementById("mobile-menu");
 
 if (menuBar && menuClose && mobileMenu) {
-    menuBar.addEventListener('click', () => {
-        mobileMenu.style.left = '0';
+    menuBar.addEventListener("click", () => {
+        mobileMenu.style.left = "0";
     });
 
-    menuClose.addEventListener('click', () => {
-        mobileMenu.style.left = '-50%';
+    menuClose.addEventListener("click", () => {
+        mobileMenu.style.left = "-50%";
     });
 }
-
 
 const heroData = [
     {
@@ -60,39 +59,41 @@ const heroData = [
         heading: "Minimally Invasive & Robotic Surgery!",
         para: "Precision surgeries with faster recovery and minimal complications using modern technology"
     }
+];
 
-]
+if (heroImg && heroHeading && heroPara) {
+    let currentIndex = 0;
+    heroImg.src = heroData[currentIndex].img;
+    heroHeading.textContent = heroData[currentIndex].heading;
+    heroPara.textContent = heroData[currentIndex].para;
+    heroImg.classList.add("active");
 
-let currentIndex = 0;
-heroImg.src = heroData[currentIndex].img;
-heroHeading.textContent = heroData[currentIndex].heading;
-heroPara.textContent = heroData[currentIndex].para;
-heroImg.classList.add('active');
+    function changeHeroImage() {
+        heroImg.classList.remove("active");
+        setTimeout(() => {
+            currentIndex = (currentIndex + 1) % heroData.length;
+            heroImg.src = heroData[currentIndex].img;
+            heroHeading.textContent = heroData[currentIndex].heading;
+            heroPara.textContent = heroData[currentIndex].para;
+            heroImg.classList.add("active");
+        }, 1000);
+    }
 
-function changeHeroImage() {
-    heroImg.classList.remove('active')
-    setTimeout(() => {
-        currentIndex = (currentIndex + 1) % heroData.length;
-        heroImg.src = heroData[currentIndex].img;
-        heroHeading.textContent = heroData[currentIndex].heading;
-        heroPara.textContent = heroData[currentIndex].para;
-
-        heroImg.classList.add('active');
-    }, 1000)
+    setInterval(changeHeroImage, 7000);
 }
-setInterval(changeHeroImage, 7000);
 
 const skillSpecialist = document.getElementById("skill-specialist");
-const paitentRoom = document.getElementById("paitent-room")
-const Awards = document.getElementById("awards")
-const satiesfiedPatient = document.getElementById("satiespied-patient")
+const paitentRoom = document.getElementById("paitent-room");
+const awards = document.getElementById("awards");
+const satiesfiedPatient = document.getElementById("satiespied-patient");
 
-let started = false
+let started = false;
+
 function startCounters() {
     let specialist = 0;
-    let room = 0
-    let awardgain = 0
-    let satiesfied = 0
+    let room = 0;
+    let awardgain = 0;
+    let satiesfied = 0;
 
     const specialistcounter = setInterval(() => {
         specialist++;
@@ -114,36 +115,39 @@ function startCounters() {
 
     const awardcounter = setInterval(() => {
         awardgain++;
-        Awards.textContent = `${awardgain}+ Awards & Recognitions`
+        awards.textContent = `${awardgain}+ Awards & Recognitions`;
+
         if (awardgain === 500) {
-            clearInterval(awardcounter)
+            clearInterval(awardcounter);
         }
-    }, 10)
+    }, 10);
 
     const satiesfiedcounter = setInterval(() => {
         satiesfied += 50;
-        satiesfiedPatient.textContent = `${satiesfied}+ Satisfied Patients`
+        satiesfiedPatient.textContent = `${satiesfied}+ Satisfied Patients`;
+
         if (satiesfied === 5000) {
-            clearInterval(satiesfiedcounter)
+            clearInterval(satiesfiedcounter);
         }
-    }, 20)
+    }, 20);
 }
 
 const achieveSection = document.getElementById("achieve");
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-        if (entry.isIntersecting && !started) {
-            startCounters();
-            started = true;
-        }
+if (achieveSection && skillSpecialist && paitentRoom && awards && satiesfiedPatient) {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting && !started) {
+                startCounters();
+                started = true;
+            }
+        });
+    }, {
+        threshold: 0.5
     });
-}, {
-    threshold: 0.5
-});
 
-observer.observe(achieveSection);
-
+    observer.observe(achieveSection);
+}
 
 const doctorCards = document.getElementsByClassName("doctor-card");
 const socialProfiles = document.getElementsByClassName("social-profile");
@@ -152,6 +156,7 @@ Array.from(doctorCards).forEach((card, index) => {
     card.addEventListener("mouseenter", () => {
         socialProfiles[index].style.left = "0";
     });
+
     card.addEventListener("mouseleave", () => {
         socialProfiles[index].style.left = "-200px";
     });
@@ -160,17 +165,17 @@ Array.from(doctorCards).forEach((card, index) => {
 const appointsubBtn = document.getElementById("appoint-sub-btn");
 const submitConfirmmessage = document.getElementById("formMessage");
 
-if (appointsubBtn) {
-    appointsubBtn.addEventListener('click', (event) => {
+if (appointsubBtn && submitConfirmmessage) {
+    appointsubBtn.addEventListener("click", (event) => {
         event.preventDefault();
-        submitConfirmmessage.textContent = `✅ Your appointment request has been successfully submitted!
-Our team will contact you shortly.`;
-        submitConfirmmessage.classList.add('show');
+        submitConfirmmessage.textContent = "Your appointment request has been successfully submitted! Our team will contact you shortly.";
+        submitConfirmmessage.classList.add("show");
     });
 }
 
 const copyrightEl = document.getElementById("copyright");
-
 const year = new Date().getFullYear();
 
-copyrightEl.textContent = `© ${year} LifeTrack. All Rights Reserved.`;
+if (copyrightEl) {
+    copyrightEl.textContent = `© ${year} LifeTrack. All Rights Reserved.`;
+}
